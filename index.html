@@ -1,14 +1,367 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>13210131</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lin's Graphic | 林榆雅個人設計作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="hero">
-        HELLO
-    </div>
+  <!-- 全版模糊草地背景 -->
+  <div class="grass-bg" aria-hidden="true"></div>
+
+  <main class="giraffe-stage">
+    <!-- 頂部立體毛絨質感主標題 -->
+    <header class="site-header">
+      <img
+        src="images/title-lins-graphic.png"
+        alt="Lin's Graphic"
+        class="main-title-img"
+      />
+    </header>
+
+    <!-- 長頸鹿白色主體輪廓、黃邊、眼睛、鼻孔與弧形 WELCOME 文字 (1000 x 4503 等比例畫布) -->
+    <svg
+      class="giraffe-svg"
+      viewBox="0 0 1000 4503"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+    >
+      <defs>
+        <!-- WELCOME 沿下巴弧度的文字路徑 -->
+        <path
+          id="welcomeArc"
+          d="M 176,684 Q 300,694 396,608"
+          fill="none"
+        />
+      </defs>
+
+      <!-- 白色長頸鹿輪廓 + 金黃色外框 -->
+      <path
+        class="giraffe-body"
+        d="M 172,126
+           C 150,126 135,148 148,176
+           C 162,208 214,230 226,256
+           C 234,274 218,302 184,334
+           C 110,404 28,486 28,566
+           C 28,635 88,686 175,692
+           L 30,2950
+           L 30,4340
+           C 30,4426 90,4448 142,4448
+           C 198,4448 254,4426 254,4340
+           L 254,3875
+           C 254,3720 390,3702 495,3702
+           C 600,3702 735,3720 735,3875
+           L 735,4340
+           C 735,4426 792,4448 851,4448
+           C 910,4448 968,4426 968,4340
+           L 968,2350
+           C 968,2210 925,2120 820,2088
+           C 710,2054 585,2042 528,1988
+           C 488,1950 478,1875 471,1800
+           C 452,1550 416,1050 404,676
+           C 464,610 518,520 538,440
+           C 554,376 550,348 564,366
+           C 590,398 632,404 658,382
+           C 686,358 688,312 652,276
+           C 602,226 512,196 420,188
+           C 332,180 282,168 238,142
+           C 210,126 188,126 172,126 Z"
+      />
+
+      <!-- 左眼（黃底、咖啡色輪廓與上下睫毛） -->
+      <g class="giraffe-eye-left">
+        <path
+          d="M 114,274 Q 168,270 212,298"
+          fill="none"
+          stroke="#994D19"
+          stroke-width="4.5"
+          stroke-linecap="round"
+        />
+        <ellipse
+          cx="166"
+          cy="322"
+          rx="42"
+          ry="37"
+          transform="rotate(-12 166 322)"
+          fill="#FCE051"
+          stroke="#994D19"
+          stroke-width="7"
+        />
+        <path
+          d="M 196,294 C 216,310 212,352 170,368 C 134,382 88,376 62,368"
+          fill="none"
+          stroke="#994D19"
+          stroke-width="6.5"
+          stroke-linecap="round"
+        />
+      </g>
+
+      <!-- 右眼（黃底、咖啡色輪廓與睫毛） -->
+      <g class="giraffe-eye-right">
+        <ellipse
+          cx="492"
+          cy="474"
+          rx="40"
+          ry="36"
+          transform="rotate(-18 492 474)"
+          fill="#FCE051"
+          stroke="#994D19"
+          stroke-width="7"
+        />
+        <path
+          d="M 454,488 C 438,464 446,426 482,422 C 510,418 538,432 560,446"
+          fill="none"
+          stroke="#994D19"
+          stroke-width="4.5"
+          stroke-linecap="round"
+        />
+        <path
+          d="M 454,488 L 510,564"
+          fill="none"
+          stroke="#994D19"
+          stroke-width="4.5"
+          stroke-linecap="round"
+        />
+      </g>
+
+      <!-- 長頸鹿兩個咖啡色鼻孔 -->
+      <g class="giraffe-nostrils" fill="none" stroke="#994D19" stroke-width="7">
+        <ellipse
+          cx="116"
+          cy="584"
+          rx="12"
+          ry="24"
+          transform="rotate(30 116 584)"
+        />
+        <ellipse
+          cx="148"
+          cy="606"
+          rx="11"
+          ry="22"
+          transform="rotate(30 148 606)"
+        />
+      </g>
+
+      <!-- 弧形 WELCOME 文字 -->
+      <text class="svg-welcome-text" text-anchor="middle">
+        <textPath href="#welcomeArc" startOffset="50%">WELCOME</textPath>
+      </text>
+
+      <!-- 兩條虛線分隔線 -->
+      <line
+        x1="92"
+        y1="1995"
+        x2="538"
+        y2="1995"
+        stroke="#EED38C"
+        stroke-width="5"
+        stroke-dasharray="16 14"
+      />
+      <line
+        x1="30"
+        y1="3674"
+        x2="968"
+        y2="3674"
+        stroke="#EED38C"
+        stroke-width="5"
+        stroke-dasharray="16 14"
+      />
+    </svg>
+
+    <!-- 1. Hero 問候標語區 -->
+    <section class="hero-intro" aria-label="歡迎詞">
+      <p class="hero-stack">
+        <span>TO</span>
+        <span>MY</span>
+        <span>DESIGN</span>
+        <span>PORTFOLIO</span>
+      </p>
+      <p class="hero-kaomoji" aria-hidden="true">ヾ(^o^)</p>
+    </section>
+
+    <!-- 2. 個人大頭貼與自我介紹區 -->
+    <section class="about-section" aria-label="關於我">
+      <div class="avatar-wrap">
+        <img
+          src="images/avatar.png"
+          alt="林榆雅插畫大頭照"
+          class="avatar-img"
+        />
+      </div>
+      <div class="about-text">
+        <h1 class="display-heading about-name">Lin,Yu-Ya</h1>
+        <p class="bio-lines">
+          目前就讀銘傳大學商業設計3年級<br />
+          這是我網站規劃與設計課ㄉ作業<br />
+          未來它可能會成為實際的網頁ㄛ<br />
+          目前這裡有一些我大一至今的作品，<br />
+          希望有你喜歡的嚕~
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. 作品集展示區 (My Work) -->
+    <section class="work-section" aria-label="作品集">
+      <h2 class="display-heading work-heading">My Work</h2>
+
+      <figure class="work-item item-woman">
+        <img
+          src="images/work-woman.jpg"
+          alt="二維電腦繪圖人像與花卉插畫作品"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-veggie">
+        <img
+          src="images/work-veggie.jpg"
+          alt="喝的蔬菜 極の青汁 橫幅廣告設計"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-aespa">
+        <img
+          src="images/work-aespa.jpg"
+          alt="AESPA Drama 二創海報設計"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-editorial">
+        <img
+          src="images/work-editorial.jpg"
+          alt="Tell me what you see 編排設計作品"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-taroee">
+        <img
+          src="images/work-taroee.jpg"
+          alt="TAROEE 芋頭零食包裝情境設計"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-tube">
+        <img
+          src="images/work-birthday-tube.png"
+          alt="MY BIRTHDAY 圓筒包裝設計"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-yellow">
+        <img
+          src="images/work-yellow-poster.jpg"
+          alt="黃色色彩學拼貼海報設計"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-bottle">
+        <img
+          src="images/work-bottle.png"
+          alt="粉色緞帶隨行杯產品設計"
+          loading="lazy"
+        />
+      </figure>
+
+      <!-- 長頸鹿右腳內的立體與裝置作品 -->
+      <figure class="work-item item-mirror">
+        <img
+          src="images/work-mirror.png"
+          alt="彎曲凸面鏡創意裝置作品"
+          loading="lazy"
+        />
+      </figure>
+
+      <figure class="work-item item-peach">
+        <img
+          src="images/work-peach.png"
+          alt="炫彩摺紙壽桃立體創作"
+          loading="lazy"
+        />
+      </figure>
+    </section>
+
+    <!-- 4. 聯絡資訊區 (左腳內) -->
+    <section class="contact-section" id="contact" aria-label="聯絡方式">
+      <h2 class="display-heading contact-heading">
+        Con<br />tact
+      </h2>
+
+      <a
+        href="mailto:13210131@me.mcu.edu.tw"
+        class="contact-email"
+        title="寄信給我：13210131@me.mcu.edu.tw"
+      >
+        13210131@me.mcu.edu.tw
+      </a>
+
+      <!-- 若要連結到自己的 IG 帳號，可將下方 href 換成你的 Instagram 網址 -->
+      <a
+        href="https://www.instagram.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-ig"
+        aria-label="Instagram"
+        title="前往 Instagram"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" ry="5.5"></rect>
+          <circle cx="12" cy="12" r="4.2"></circle>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </a>
+    </section>
+
+    <!-- 5. 頁尾版權宣告 -->
+    <footer class="site-footer">
+      Copyright © 2026 Lin's Graphic. All Rights Reserved.
+    </footer>
+  </main>
+
+  <!-- 作品點擊放大預覽視窗 (Lightbox) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="作品放大預覽">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="關閉預覽">✕</button>
+    <img src="" alt="" id="lightboxImg" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.work-item img').forEach((img) => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = img.alt;
+        lightbox.classList.add('is-open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('is-open');
+      lightbox.setAttribute('aria-hidden', 'true');
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
 </body>
 </html>
